@@ -46,6 +46,7 @@
 |:---:|---|---|:---:|:---:|
 | 수료 | AI Fundamentals | Google · Coursera | 2026.07 | - |
 | 수료 | AI for Brainstorming and Planning | Google · Coursera | 2026.07 | - |
+| 수료 | GameAIfy Contest (AI 게임 제작 공모전) | 앵커노드 | 2025.09 | - |
 
 ## 📊 GitHub 스탯
 
