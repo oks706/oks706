@@ -45,6 +45,7 @@
 | 구분 | 이름 | 기관 | 시기 | 인증 |
 |:---:|---|---|:---:|:---:|
 | 수료 | AI Fundamentals | Google · Coursera | 2026.07 | - |
+| 수료 | AI for Brainstorming and Planning | Google · Coursera | 2026.07 | - |
 
 ## 📊 GitHub 스탯
 
