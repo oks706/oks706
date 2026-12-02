@@ -42,7 +42,7 @@
 <a href="https://github.com/oks706/unmanned-store"><img src="assets/cards/unmanned-store.jpg" alt="정전된 관리실 문간에 얼굴 화면만 빛나는 안내 로봇이 서 있는 게임 화면" width="100%"></a>
 <p><b><a href="https://github.com/oks706/unmanned-store">🏪 무인 매장 야간 관리</a></b></p>
 <p>무인 편의점 관리실에서 로봇들을 막으며 아침 6시까지 버티는 웹 3D 공포 게임</p>
-<p><sub>TypeScript · ForgeAX Engine · WebGPU</sub><br><sub>✅ <a href="https://oks706.github.io/unmanned-store/">0.2.1 공개</a></sub></p>
+<p><sub>TypeScript · ForgeAX Engine · WebGPU</sub><br><sub>✅ <a href="https://oks706.github.io/unmanned-store/">0.2.2 공개</a></sub></p>
 </td>
 </tr>
 </table>
