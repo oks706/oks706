@@ -25,10 +25,10 @@
 <p><sub>PyTorch · YOLO26 · CLIP · Gradio</sub><br><sub>✅ <a href="https://github.com/oks706/logoguard/releases/tag/v0.1.0">v0.1.0 공개</a></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/oks706/minkkahaeng-ai-intro"><img src="assets/cards/minkkahaeng.jpg" alt="민까행 AI 팀 소개영상의 엔딩 장면" width="100%"></a>
-<p><b><a href="https://github.com/oks706/minkkahaeng-ai-intro">🎬 민까행 AI 팀 소개영상</a></b></p>
-<p>게이밍 PC 한 대의 로컬 AI만으로 캐릭터·애니메이션·음악·더빙까지 만드는 30초 영상 파이프라인</p>
-<p><sub>Z-Image · Wan2.2 · Stable Audio · Qwen3 TTS</sub><br><sub>✅ TRAITHON 2026 출품</sub></p>
+<a href="https://github.com/oks706/hufs-campus-map"><img src="assets/cards/campus-map.jpg" alt="한국외대 글로벌캠퍼스 건물과 도로를 손그림 입체 지도로 그린 화면" width="100%"></a>
+<p><b><a href="https://github.com/oks706/hufs-campus-map">🗺️ 한국외대 캠퍼스 지도</a></b></p>
+<p>건물 안 식당·강의실의 층과 입구, 지금 영업 중인 식당을 휴대폰에서 바로 찾는 손그림 입체 지도</p>
+<p><sub>HTML · JavaScript · OpenStreetMap</sub><br><sub>✅ <a href="https://oks706.github.io/hufs-campus-map/">공개</a></sub></p>
 </td>
 </tr>
 <tr>
